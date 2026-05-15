@@ -1,0 +1,35 @@
+<div class="contenedor">
+
+  <h1>📝 Lista de Notas</h1>
+
+  <div class="formulario">
+
+    <input type="text" [(ngModel)]="nuevaNota" placeholder="Escribe una nota...">
+
+    <app-boton texto="Agregar" (accion)="agregarNota()"></app-boton>
+
+  </div>
+
+  <div class="lista-notas">
+
+    <div class="nota" *ngFor="let nota of notas; let i = index" [class.importante]="nota.importante">
+
+      <p>{{ nota.texto }}</p>
+
+      <div class="acciones">
+
+        <button class="importante-btn" (click)="marcarImportante(nota)">
+          ⭐ Importante
+        </button>
+
+        <button class="eliminar-btn" (click)="eliminarNota(i)">
+          ❌ Eliminar
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

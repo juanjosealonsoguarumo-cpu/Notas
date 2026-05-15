@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenedor {
+    width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 12px;
+    background: #f5f5f5;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.formulario {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.lista-notas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nota {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 6px solid #3498db;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nota.importante {
+    background: #fff3b0;
+    border-left: 6px solid #f39c12;
+}
+
+.acciones {
+    display: flex;
+    gap: 10px;
+}
+
+.importante-btn {
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #f1c40f;
+}
+
+.eliminar-btn {
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #e74c3c;
+    color: white;
+}
